@@ -1,11 +1,17 @@
-# AI Resume Screener (Internship Prototype)
+# AI Resume Screener (Prototype)
 
-A proof-of-concept resume screening notebook from my 2-month AI/ML internship at Edutez (summer break after Year 1), illustrating a basic candidate-to-role matching workflow against predefined parameters.
+An early AI/ML internship prototype built during a 2-month online internship at Edutez to demonstrate how an automated resume-screening workflow operates using predefined parameters.
 
-## Context & Transparency
-- **Background:** Entered the internship with no prior AI/ML background to build foundational familiarity; project topics were issued late as regular semester coursework overlapped with the certification deliverable.
-- **Implementation:** Fully AI-generated prototype used to satisfy the certification artifact requirement and serve as a reference—not a self-authored production system or trained ML model.
-- **Limitations:** Relies on predefined parameters and sample/simulated inputs rather than external datasets, benchmarks, or live deployment.
+## Overview
+- Evaluates sample resumes against predefined scoring/matching parameters to illustrate basic screening and recommendation mechanics
+- Built with LLM-assisted scaffolding as an exploratory learning prototype rather than a production-ready HR system
+- Intentionally minimal structure focused on demonstrating end-to-end input-to-output flow
 
-## Status
-Archived as a first-year internship record and study reference alongside later coursework and hands-on implementations.
+## Scope & Limitations
+- Uses predefined rules/parameters and sample data rather than a trained, validated hiring model
+- Intended strictly for educational and demonstration purposes—not suitable for real-world candidate evaluation or automated hiring decisions
+
+## Setup & Usage
+1. Clone the repository and install the Python dependencies listed in the project.
+2. Place or configure sample resume inputs as expected by the script/notebook.
+3. Run the main script or notebook to view screening scores and parameter-based outputs.
