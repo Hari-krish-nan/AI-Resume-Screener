@@ -11,6 +11,9 @@ Exploratory AI/ML prototype built during a 2-month online internship at Edutez t
 - Uses synthetic sample resumes and derived similarity targets rather than real-world hiring data or a validated recruiting model
 - Intended strictly for demonstration and learning—not for automated hiring decisions
 
-## Setup & Usage
-1. Clone the repository and install the required Python dependencies (including `spacy` and its `en_core_web_sm` model).
-2. Run the notebook in order to generate rankings, visualizations, and baseline outputs.
+## Pipeline & Dependencies
+- Stack: Python, `pandas`, `numpy`, `spacy` (`en_core_web_sm`), `scikit-learn` (TF-IDF + cosine similarity), `tensorflow`/Keras (baseline check), `matplotlib`/`seaborn`.
+- Quickstart:
+  ```bash
+  pip install pandas numpy spacy scikit-learn tensorflow matplotlib seaborn
+  python -m spacy download en_core_web_sm
